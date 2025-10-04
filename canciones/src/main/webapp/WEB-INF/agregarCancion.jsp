@@ -11,7 +11,6 @@
 <body>
     <h1>Agregar Canción</h1>
 
-    <!-- Formulario enlazado al modelAttribute "cancion" -->
     <form:form action="/canciones/procesa/agregar" method="post" modelAttribute="cancion">
 
         <p>

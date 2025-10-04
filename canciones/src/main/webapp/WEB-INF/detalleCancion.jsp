@@ -26,5 +26,16 @@
 
     <br>
     <a href="/canciones">Volver a lista de canciones</a>
+
+    <br>
+    <form action="/canciones/formulario/editar/${cancion.id}" method="get">
+        <button type="submit">Editar Canción</button>
+    </form>
+
+    <form action="/canciones/procesar/eliminar/${cancion.id}" method="POST">
+        <input type="hidden" name="_method" value="DELETE"/>
+        <button type="submit">Eliminar Canción</button>
+    </form>
+
 </body>
 </html>
